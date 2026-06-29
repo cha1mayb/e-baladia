@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">e-baladia</string>
+    <string name="title_activity_main">e-baladia</string>
+    <string name="package_name">com.ebaladia.app</string>
+    <string name="custom_url_scheme">com.ebaladia.app</string>
+</resources>

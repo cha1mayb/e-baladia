@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "784478889240",
+    "project_id": "e-baladia",
+    "storage_bucket": "e-baladia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:784478889240:android:fad10b20a70e774b052a6d",
+        "android_client_info": {
+          "package_name": "com.ebaladia.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "784478889240-n94o83ho3knm4bcbaacoe764er9uspuf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ebaladia.app",
+            "certificate_hash": "a55c0241caefd8c90d87f72cf66ac76058dd991b"
+          }
+        },
+        {
+          "client_id": "784478889240-qibjimrim3ch7dp61apnann5ualbihl4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxZH6947-yJrw0SAGEChMfcs7zV2lL8Ig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "784478889240-qibjimrim3ch7dp61apnann5ualbihl4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
